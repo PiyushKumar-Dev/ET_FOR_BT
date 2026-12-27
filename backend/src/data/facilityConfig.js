@@ -24,11 +24,11 @@ const FACILITY_CONFIG = {
   assets: [] // Will be populated from agent data
 };
 
-// Generate 106 assets matching Python facility_config
+// Generate 102 assets matching Python facility_config
 const ASSET_TYPES_PER_ZONE = {
-  'ZONE-01': [['ROTATING', 8], ['STATIC', 6], ['ELECTRICAL', 3], ['ENVIRONMENTAL', 2]],
-  'ZONE-02': [['ROTATING', 6], ['STATIC', 8], ['ELECTRICAL', 2], ['ENVIRONMENTAL', 2]],
-  'ZONE-03': [['ROTATING', 4], ['STATIC', 4], ['ELECTRICAL', 6], ['ENVIRONMENTAL', 3]],
+  'ZONE-01': [['ROTATING', 10], ['STATIC', 7], ['ELECTRICAL', 3], ['ENVIRONMENTAL', 2]],
+  'ZONE-02': [['ROTATING', 7], ['STATIC', 9], ['ELECTRICAL', 2], ['ENVIRONMENTAL', 2]],
+  'ZONE-03': [['ROTATING', 5], ['STATIC', 5], ['ELECTRICAL', 6], ['ENVIRONMENTAL', 3]],
   'ZONE-04': [['ROTATING', 2], ['STATIC', 10], ['ELECTRICAL', 2], ['ENVIRONMENTAL', 2]],
   'ZONE-05': [['ROTATING', 0], ['STATIC', 2], ['ELECTRICAL', 8], ['ENVIRONMENTAL', 2]],
   'ZONE-06': [['ROTATING', 5], ['STATIC', 3], ['ELECTRICAL', 3], ['ENVIRONMENTAL', 2]]

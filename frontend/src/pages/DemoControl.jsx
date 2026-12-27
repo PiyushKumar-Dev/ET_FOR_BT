@@ -63,7 +63,7 @@ const DEMO_SCRIPT = [
   { time: '1:15', action: 'CRITICAL alert fires — "Explosion Precursor — 3 agents"' },
   { time: '1:25', action: 'Click alert → show single-agent scores (42, 38, 25) vs compound (95)' },
   { time: '1:40', action: 'Navigate to Agent Intelligence — show compound flow diagram' },
-  { time: '2:00', action: 'Show RAG output: similar historical incident + regulatory reference' },
+  { time: '2:00', action: 'Show RAG output: similar past incident (synthetic) + regulatory reference' },
   { time: '2:15', action: 'Show recommendations in priority order with time-to-act' },
   { time: '2:30', action: 'Acknowledge alert — show incident logged to timeline' },
   { time: '2:45', action: 'Click "Reset All" — risk score returns to baseline' },

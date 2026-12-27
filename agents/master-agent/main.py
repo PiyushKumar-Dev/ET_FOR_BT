@@ -1,15 +1,15 @@
 """
-Master Risk Intelligence Agent — FastAPI + LangChain + FAISS + Compound Fusion
+Master Risk Intelligence Agent — FastAPI + FAISS + LLM + Compound Fusion
 Industrial Guardian AI — ET Hackathon 2026
 
 [Innovation] THE CENTREPIECE: Multi-agent fusion that detects compound risks
 no single agent would catch. Compound score 95 vs individual scores ≤ 45.
 
 Architecture:
-1. Poll all 4 sub-agents every 30 seconds
-2. Run compound risk detection (rule + ML fusion)
-3. RAG retrieval from 500+ incident knowledge base
-4. LLM narrative generation
+1. Poll all 4 sub-agents (the backend triggers this every 30 seconds)
+2. Run compound risk detection (rule-based fusion of the agents' scores)
+3. RAG retrieval from 500 synthetic incidents
+4. LLM narrative (direct OpenAI/Anthropic API call, rule-based text without an API key)
 5. Emit structured output to backend via webhook
 """
 

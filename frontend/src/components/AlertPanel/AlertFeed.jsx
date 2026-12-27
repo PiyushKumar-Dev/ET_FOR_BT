@@ -100,7 +100,7 @@ function AlertItem({ alert, onAcknowledge, onSuppress }) {
           {alert.similar_historical_incidents?.length > 0 && (
             <div style={{ marginBottom: 10 }}>
               <div style={{ fontSize: 10, fontWeight: 700, color: 'var(--text-muted)', textTransform: 'uppercase', marginBottom: 6 }}>
-                📚 Similar Historical Incidents (RAG)
+                📚 Similar Past Incidents (RAG, synthetic data)
               </div>
               {alert.similar_historical_incidents.slice(0, 2).map(inc => (
                 <div key={inc.incident_id} className="rag-incident">

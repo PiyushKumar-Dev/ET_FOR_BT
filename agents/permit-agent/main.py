@@ -1,10 +1,11 @@
 """
-Permit & Maintenance Intelligence Agent — FastAPI + LangChain + Rule Engine
+Permit & Maintenance Intelligence Agent — FastAPI + Rule Engine + LLM Summary
 Industrial Guardian AI — ET Hackathon 2026
 
 [Technical Excellence] Two-layer conflict detection:
 1. Rule engine — deterministic, fast, catches known patterns
-2. LangChain LLM layer — catches non-obvious combinations
+2. LLM layer (direct OpenAI/Anthropic API call) — summarises permit risk in plain English;
+   falls back to rule-based text when no API key is set
 """
 
 from fastapi import FastAPI
