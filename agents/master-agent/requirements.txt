@@ -3,9 +3,6 @@ uvicorn[standard]
 pydantic
 httpx
 python-dotenv
-langchain
-langchain-openai
-langchain-anthropic
 numpy
 faiss-cpu
 sentence-transformers

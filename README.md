@@ -123,7 +123,7 @@ npm run dev
 | 1:15 | CRITICAL alert fires — "Explosion Precursor" |
 | 1:25 | Click alert → show individual scores (42, 38, 25) vs compound (**95**) |
 | 1:40 | Navigate to **Agent Intelligence** — compound flow diagram |
-| 2:00 | Show RAG output: similar historical incident + regulatory reference |
+| 2:00 | Show RAG output: similar past incident (synthetic) + regulatory reference |
 | 2:15 | Show recommendations with time-to-act priorities |
 | 2:30 | Acknowledge alert — show incident in timeline |
 | 2:45 | Click **Reset All** — facility returns to baseline |

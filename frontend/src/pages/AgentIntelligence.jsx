@@ -8,9 +8,9 @@ import { agentsApi } from '../services/api';
 
 const AGENTS = [
   { key: 'scada', label: 'SCADA Agent', icon: '📊', color: '#3b82f6', method: 'Isolation Forest + SHAP', port: 8001 },
-  { key: 'iot',   label: 'IoT Agent',   icon: '🌡️', color: '#22d3ee', method: 'Rule Engine + ML',     port: 8002 },
-  { key: 'vision',label: 'Vision Agent',icon: '👁️', color: '#a78bfa', method: 'YOLOv8 + Simulation',  port: 8003 },
-  { key: 'permit',label: 'Permit Agent',icon: '📋', color: '#fbbf24', method: 'LangChain + Rules',     port: 8004 },
+  { key: 'iot',   label: 'IoT Agent',   icon: '🌡️', color: '#22d3ee', method: 'Rule Engine',          port: 8002 },
+  { key: 'vision',label: 'Vision Agent',icon: '👁️', color: '#a78bfa', method: 'Simulated Detections + YOLOv8n', port: 8003 },
+  { key: 'permit',label: 'Permit Agent',icon: '📋', color: '#fbbf24', method: 'Rules + LLM Summary',   port: 8004 },
   { key: 'master',label: 'Master AI',   icon: '🧠', color: '#ff2d55', method: 'FAISS RAG + LLM Fusion', port: 8005 },
 ];
 
@@ -208,7 +208,7 @@ function CompoundFlowDiagram({ masterOutput, agentHeartbeat }) {
       {masterOutput?.similar_historical_incidents?.length > 0 && (
         <div style={{ marginTop: 16 }}>
           <div style={{ fontSize: 11, fontWeight: 700, color: 'var(--text-muted)', textTransform: 'uppercase', marginBottom: 8 }}>
-            📚 Similar Historical Incidents (RAG Retrieval)
+            📚 Similar Past Incidents (RAG, synthetic data)
           </div>
           {masterOutput.similar_historical_incidents.map(inc => (
             <div key={inc.incident_id} className="rag-incident">
